@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "placa": "OPO 46E4",
+        "modelo": "CHEVROLETE ONIX LT",
+        "ano": "2013"
+    },
+    {
+        "id": 2,
+        "placa": "JHON6529",
+        "modelo": "FIAT PALIO FIRE",
+        "ano": "2008"
+    },
+    {
+        "id": 3,
+        "placa": "RPS2J23",
+        "modelo": "POP 110",
+        "ano": "2020"
+    }
+]
